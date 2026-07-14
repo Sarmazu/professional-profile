@@ -162,6 +162,7 @@ Engineering management, platform leadership, delivery management, infrastructure
 3000+ виртуальных машин
 15+ кластеров kubernetes
 суммарная нагрузка 100 000 rps 
+availability 99,999%
 100+ микросервисов
 потребители все системы банка
 mission critical level
