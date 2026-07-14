@@ -13,6 +13,7 @@ The repository should help with:
 - preparing role-specific resume versions;
 - giving AI agents structured context for screening and matching;
 - maintaining a public case portfolio without exposing private source files;
+- auditing and preparing public profile updates, such as LinkedIn wording;
 - keeping a version history of public career materials;
 - separating internal drafts from external/public wording.
 
@@ -43,6 +44,7 @@ Appropriate content:
 - public resume versions;
 - AI-readable professional profile files;
 - role-specific positioning files;
+- platform-specific public profile drafts and audits;
 - public case portfolio files;
 - target-role notes;
 - do-not-claim / limitation notes;
@@ -90,7 +92,11 @@ Bad agent behavior:
 
 ## Current content model
 
-The repository is expected to contain a small number of Markdown files rather than a large documentation tree.
+The repository is expected to contain a small number of Markdown files rather than a large documentation tree. It currently has three content layers:
+
+1. Repository governance and source context.
+2. Public-safe factual corpus and target-role map.
+3. Derived role-specific and platform-specific outputs.
 
 Current public content:
 
@@ -98,28 +104,31 @@ Current public content:
 - `AGENTS.md` — mandatory rules for AI agents working with the repository.
 - `ai-readable-professional-profile.md` — AI-readable professional profile generated from the approved source cases table. This is the main public fact base for derivative materials.
 - `target-roles.md` — target role map for screening, matching, positioning, and resume generation.
-- `resumes/technical-program-manager-hh.md` — role-specific hh.ru-style resume for Technical Program Manager / Руководитель технических программ.
-- `resumes/internal-developer-platform-lead-hh.md` — role-specific hh.ru-style resume for Internal Developer Platform Lead / Руководитель внутренней платформы разработки.
-- `resumes/ai-infrastructure-program-manager-hh.md` — role-specific hh.ru-style resume for AI Infrastructure Program Manager / AI Platform Program Manager.
+- `resumes/technical-program-manager.md` — role-specific resume for Technical Program Manager / Infrastructure & Platform Transformation.
+- `resumes/internal-developer-platform-lead.md` — role-specific resume for Internal Developer Platform Lead / Руководитель внутренней платформы разработки.
+- `resumes/ai-infrastructure-program-manager.md` — role-specific resume for AI Infrastructure Program Manager / AI Platform Program Manager.
 
 The core workflow is:
 
 1. Private source materials are updated outside this repository.
 2. `ai-readable-professional-profile.md` is refreshed from the approved source table while preserving the established Markdown structure.
-3. Role-specific materials are generated from the AI-readable profile and `target-roles.md`.
-4. Public safety rules from `AGENTS.md` are applied before publishing.
+3. `target-roles.md` defines the role map and positioning priorities.
+4. Role-specific resumes are generated or updated in `resumes/`.
+5. Platform-specific profile work, such as LinkedIn audits and update drafts, is prepared in `linkedin/` when needed.
+6. Public safety rules from `AGENTS.md` are applied before publishing or tracking any derivative material.
 
 Typical structure:
 
 ```text
 README.md
 AGENTS.md
+.gitignore
 ai-readable-professional-profile.md
 target-roles.md
 resumes/
-  technical-program-manager-hh.md
-  internal-developer-platform-lead-hh.md
-  ai-infrastructure-program-manager-hh.md
+  technical-program-manager.md
+  internal-developer-platform-lead.md
+  ai-infrastructure-program-manager.md
 ```
 
 The structure can grow, but it should stay simple. New files should be created only when they solve a clear publication, screening, or automation need.
