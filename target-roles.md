@@ -10,9 +10,9 @@ Technical Program Manager / Infrastructure, Platform & Delivery Transformation
 
 This is the main positioning frame. It reflects experience in technical programs, infrastructure transformation, platform and delivery changes, CI/CD, Kubernetes/VM infrastructure, production readiness, capacity planning, migration programs, cross-functional coordination, and mission-critical systems.
 
-## Layer 1 — Core target roles
+## Core target roles
 
-### 1. Technical Program Manager — Infrastructure / Platform
+### 1. Technical Program Manager, Infrastructure & Platform
 
 Search terms:
 
@@ -32,7 +32,31 @@ Why relevant:
 
 The strongest match for experience with infrastructure migrations, CI/CD transformation, cutover readiness, production risks, cross-team coordination, delivery programs, mission-critical systems, VM/Kubernetes infrastructure, and large-scale platform changes.
 
-### 2. Infrastructure Transformation Manager
+Lead with cases 6 and 5: the mission-critical VMware/RHEL to OpenStack/AstraLinux migration and the CI/CD stack migration. Prioritize roles accountable for a cross-team program outcome, not just project coordination.
+
+### 2. Delivery & Infrastructure Lead
+
+Search terms: `Delivery & Infrastructure Lead`, `Platform Infrastructure & Delivery Lead`, `Infrastructure Engineering Manager`.
+
+Own the ongoing infrastructure and delivery function: capacity planning, infrastructure lifecycle, CI/CD evolution, and release readiness. Lead with cases 3 and 4: ownership of the infrastructure and delivery function for the authentication platform, and building an internal platform service for product teams.
+
+### 3. Engineering Manager, Developer Productivity & AI Enablement
+
+Search terms: `Engineering Manager, Developer Productivity`, `Developer Experience Manager`, `Engineering Enablement Manager`, `Internal AI Tools Lead`.
+
+Lead an engineering team that improves how developers work through internal tooling, standards, and AI-assisted workflows. Lead with cases 1 and 4: Team Harness adoption in the DevOps team and building the internal platform service. Present Team Harness as team-level adoption of agents and spec-driven development, not as leadership of AI/ML product development or ownership of an enterprise AI platform.
+
+### 4. DevOps Team Lead
+
+Search terms: `DevOps Team Lead`, `Team Lead DevOps`, `DevOps Manager`, `Руководитель команды DevOps`.
+
+Lead and develop the DevOps team, organize its work, and improve CI/CD and release operations. Lead with cases 4 and 5: building the team and modernizing CI/CD. For AI-focused vacancies, use `DevOps Team Lead | AI-Assisted Software Delivery` and cite Team Harness as a case, not a job title or the Harness CI/CD product. Check hands-on stack requirements separately.
+
+Case numbers refer to [AI-readable Professional Profile V2](ai-readable-professional-profile-v2.md).
+
+## Adjacent infrastructure and platform roles
+
+### Infrastructure Transformation Manager
 
 Search terms:
 
@@ -49,7 +73,7 @@ Why relevant:
 
 Relevant to experience with migration from VMware/RHEL to OpenStack/AstraLinux, CI/CD stack migration, infrastructure lifecycle changes, capacity planning, infrastructure ordering/budgeting, and work inside complex enterprise constraints.
 
-### 3. Internal Developer Platform Lead / Руководитель внутренней платформы разработки
+### Internal Developer Platform Lead / Руководитель внутренней платформы разработки
 
 Search terms:
 
@@ -69,7 +93,7 @@ Why relevant:
 
 Relevant to experience building internal platform services for product teams: CI/CD pipelines, delivery process, engineering standards, onboarding, quality gates, deployment patterns, developer workflows, and platform service model.
 
-### 4. Platform Engineering Manager
+### Platform Engineering Manager
 
 Search terms:
 
@@ -86,7 +110,9 @@ Why relevant:
 
 Relevant to experience with DevOps/platform team creation, CI/CD standardization, Kubernetes, infrastructure patterns, platform delivery, onboarding of consuming teams, and engineering practices.
 
-### 5. Infrastructure Engineering Manager
+Use as a search title for Delivery & Infrastructure Lead when the vacancy owns infrastructure and delivery, or for Engineering Manager, Developer Productivity & AI Enablement when it focuses on developer-facing tools and workflows.
+
+### Infrastructure Engineering Manager
 
 Search terms:
 
@@ -102,11 +128,11 @@ Why relevant:
 
 Relevant to experience managing infrastructure function, VM/Kubernetes/capacity planning, infrastructure lifecycle, production readiness, and coordination with architecture, operations, and product teams.
 
-## Layer 2 — Platform / Cloud / SaaS expansion
+## Platform / Cloud / SaaS expansion
 
 This layer extends the positioning from internal enterprise infrastructure toward cloud, SaaS and managed platform services. These roles are relevant when the vacancy is about platform service development, delivery roadmap, onboarding consumers, reliability, infrastructure lifecycle, service operations, releases, and coordination between engineering, product and operations.
 
-### 6. Cloud / SaaS Platform Program Manager
+### Cloud / SaaS Platform Program Manager
 
 Search terms:
 
@@ -133,7 +159,7 @@ Good fit when the role is about delivery, platform operations, customer or inter
 
 Less relevant when the role is mainly commercial SaaS product ownership focused on pricing, revenue, churn, CAC, go-to-market or P&L.
 
-### 7. Platform Services / Managed Services Manager
+### Platform Services / Managed Services Manager
 
 Search terms:
 
@@ -158,11 +184,11 @@ Good fit when the role includes technical platform ownership, delivery, automati
 
 Less relevant if the role is generic ITSM service delivery without engineering depth.
 
-## Layer 3 — AI infrastructure and AI-enabled productivity
+## Adjacent AI infrastructure and productivity roles
 
 This layer is an adjacent and differentiating direction. AI-related pet-lab experience should be presented as hands-on learning and practical understanding of AI infrastructure, external memory, AgentOps, semantic retrieval and agentic tooling. It must not be presented as production enterprise AI platform experience.
 
-### 8. AI Infrastructure Program Manager
+### AI Infrastructure Program Manager
 
 Search terms:
 
@@ -184,7 +210,7 @@ Good fit when the role is about managing AI infrastructure programs, internal AI
 
 Less relevant if the role expects ML research, model training, deep MLOps implementation or hands-on AI engineering as the core responsibility.
 
-### 9. AI Engineering Productivity Lead / Internal AI Tools Lead
+### AI Engineering Productivity Lead / Internal AI Tools Lead
 
 Search terms:
 
@@ -208,7 +234,7 @@ Good fit when the role is about implementing AI tools, knowledge bases, automati
 
 Less relevant if the role is about ML research, model training, or MLOps engineering as an individual contributor.
 
-### 10. AgentOps / Knowledge Automation Platform Lead
+### AgentOps / Knowledge Automation Platform Lead
 
 Search terms:
 
@@ -235,7 +261,7 @@ Less relevant if the role is positioned as pure AI Engineer or ML Engineer.
 
 These roles may be relevant if the specific vacancy strongly overlaps with infrastructure, platform, delivery, engineering enablement, cloud/platform services or technical programs. They should not replace the primary positioning.
 
-### 11. DevOps Manager / Head of DevOps
+### DevOps Manager / Head of DevOps
 
 Search terms:
 
@@ -253,7 +279,7 @@ Relevant if the role includes platform ownership, CI/CD transformation, delivery
 
 Less relevant if it is only a small line-management DevOps role without a transformation or platform agenda.
 
-### 12. Release Engineering Manager / Delivery Platform Manager
+### Release Engineering Manager / Delivery Platform Manager
 
 Search terms:
 
@@ -273,7 +299,7 @@ Relevant if the role is about delivery platform, release engineering, CI/CD tran
 
 Less relevant if it is only release coordination without engineering platform ownership.
 
-### 13. Engineering Productivity Manager / Developer Experience Manager
+### Engineering Productivity Manager / Developer Experience Manager
 
 Search terms:
 
@@ -293,7 +319,7 @@ May overlap with Internal Developer Platform Lead, but is broader and can includ
 
 ## Role matching guidance for agents
 
-Agents should prioritize roles where the candidate's experience can be supported by concrete cases:
+Prioritize the four core tracks. Match the vacancy by what the role owns: a technical program, the infrastructure and delivery function, developer productivity and AI enablement, or the DevOps team. Prefer concrete evidence of:
 
 - technical programs and cross-team delivery;
 - infrastructure and platform transformation;
