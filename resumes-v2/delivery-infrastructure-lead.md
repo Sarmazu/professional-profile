@@ -1,4 +1,4 @@
-# Delivery & Infrastructure Lead
+# Руководитель инфраструктуры и DevOps / Delivery & Infrastructure Lead
 
 Иван Медведев
 
@@ -39,7 +39,7 @@
 
 ## Ключевые компетенции
 
-Capacity planning, инфраструктурный lifecycle, VM, Kubernetes, IaC, CI/CD, DevSecOps, готовность сред и релизов.
+Capacity planning, инфраструктурный lifecycle, VM, Kubernetes, IaC, CI/CD, DevSecOps, готовность сред и релизов (release readiness).
 
 ## Образование и повышение квалификации
 
